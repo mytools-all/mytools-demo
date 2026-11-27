@@ -27,3 +27,7 @@ MyTools 统一示例：复制和读取剪贴板、打开链接、读取系统路
 ## 作为开发案例
 
 完整入门见 [插件开发指南](https://github.com/mytools-all/mytools/blob/main/docs/plugin-development/README.md) 与 [Demo 逐步说明](https://github.com/mytools-all/mytools/blob/main/docs/plugin-development/demo-walkthrough.md)。源码中五个按钮共用 call/catch，不依赖宿主源码。浏览器预览没有桥接，不能使用系统能力；真实验证请安装到宿主。
+
+## MyTools 兼容范围
+
+版本 0.1.2 声明支持 MyTools >=0.2.0 <0.3.0（0.2.x 稳定版），插件 API 为 v1。主程序超出范围时应更新插件或使用受支持的主程序版本。旧版主程序可能不识别此声明，请先升级到提供兼容检查的 MyTools。
